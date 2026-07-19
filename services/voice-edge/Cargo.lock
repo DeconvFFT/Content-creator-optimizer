@@ -826,12 +826,13 @@ checksum = "0fda2ff0d084019ba4d7c6f371c95d8fd75ce3524c3cb8fb653a3023f6323e64"
 
 [[package]]
 name = "silero"
-version = "0.4.0"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7f32351f118b2a063d1fbf915a3ea915716c87fdb220f235d85654c900a60288"
+checksum = "5a9db3d4b7c487951ca0795371654810742e15cf63398bdf10ae1fdd18893900"
 dependencies = [
  "ort",
  "thiserror",
+ "zuoer",
 ]
 
 [[package]]
@@ -1340,3 +1341,12 @@ name = "zmij"
 version = "1.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa"
+
+[[package]]
+name = "zuoer"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ef54fa3518bd5f6029ae718df4a14f890e67c36b12d7d37a738660cea18f06fc"
+dependencies = [
+ "thiserror",
+]
